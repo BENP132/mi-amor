@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌻 Feliz 21 de Septiembre 💖</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(45deg, 
+                #ff9a8b 0%, 
+                #a8e6cf 25%, 
+                #ffd3a5 50%, 
+                #fd9853 75%, 
+                #ffb347 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, #ff6b35, #f7931e, #ffdc00, #ff6b35);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: titleGradient 3s ease infinite, titleFloat 4s ease-in-out infinite;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        @keyframes titleGradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        @keyframes titleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .message-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: 
+                0 25px 50px rgba(0,0,0,0.15),
+                0 0 0 1px rgba(255,255,255,0.2) inset;
+            text-align: center;
+            max-width: 600px;
+            margin: 2rem;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .message-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #ff6b35, #f7931e, #ffdc00, #ff1744, #e91e63);
+            border-radius: 27px;
+            z-index: -1;
+            animation: borderGlow 3s linear infinite;
+        }
+
+        @keyframes borderGlow {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .message-card h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #d63384;
+            margin-bottom: 1.5rem;
+            font-size: 2.5rem;
+            font-weight: 600;
+        }
+
+        .date-highlight {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, #ff1744, #e91e63, #9c27b0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 1.5rem 0;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .message-card p {
+            color: #2d5016;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+
+        /* GIRASOL CORREGIDO - CENTRO PERFECTAMENTE CENTRADO */
+        .sunflower {
+            position: absolute;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.2));
+            z-index: 5;
+        }
+
+        .sunflower:hover {
+            transform: scale(1.3) rotate(15deg);
+            filter: drop-shadow(0 15px 30px rgba(0,0,0,0.3));
+        }
+
+        .sunflower-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+        }
+
+        .sunflower-center {
+            width: 45px;
+            height: 45px;
+            background: radial-gradient(circle at 30% 30%, 
+                #8B4513 0%, 
+                #654321 30%, 
+                #3d2817 70%, 
+                #2d1810 100%);
+            border-radius: 50%;
+            position: absolute;
+            top: 82%;
+            left: 65%;
+            transform: translate(-50%, -50%);
+            animation: centerRotate 20s linear infinite;
+            z-index: 10;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .sunflower-center::before {
+            content: '';
+            position: absolute;
+            width: 35px;
+            height: 35px;
+            background: radial-gradient(circle at 20% 20%, 
+                #a0522d 0%, 
+                #654321 60%);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .sunflower-center::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><circle cx="3" cy="3" r="0.8" fill="%23654321"/><circle cx="8" cy="5" r="0.6" fill="%23654321"/><circle cx="12" cy="8" r="0.7" fill="%23654321"/><circle cx="6" cy="10" r="0.5" fill="%23654321"/><circle cx="14" cy="14" r="0.8" fill="%23654321"/><circle cx="9" cy="16" r="0.6" fill="%23654321"/><circle cx="16" cy="6" r="0.5" fill="%23654321"/></svg>');
+            border-radius: 50%;
+        }
+
+        .petal-layer {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .sunflower-petal {
+            position: absolute;
+            width: 35px;
+            height: 15px;
+            background: linear-gradient(135deg, 
+                #FFD700 0%, 
+                #FFA500 30%, 
+                #FF8C00 70%, 
+                #FF7F00 100%);
+            border-radius: 60% 20% 60% 20%;
+            /* CORREGIDO: transform-origin desde el centro del pétalo hacia el centro de la flor */
+            transform-origin: 50% 250%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .sunflower-petal::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, 
+                rgba(255,255,255,0.3) 0%, 
+                transparent 50%);
+            border-radius: 60% 20% 60% 20%;
+        }
+
+        .petal-layer-1 .sunflower-petal {
+            width: 40px;
+            height: 18px;
+            /* CORREGIDO: transform-origin ajustado para centrado perfecto */
+            transform-origin: 50% 220%;
+        }
+
+        .petal-layer-2 .sunflower-petal {
+            width: 32px;
+            height: 13px;
+            /* CORREGIDO: transform-origin ajustado para centrado perfecto */
+            transform-origin: 50% 280%;
+            opacity: 0.9;
+        }
+
+        /* Pétalos individuales con rotación */
+        .petal-layer-1 .sunflower-petal:nth-child(1) { transform: rotate(0deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(2) { transform: rotate(24deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(3) { transform: rotate(48deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(4) { transform: rotate(72deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(5) { transform: rotate(96deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(6) { transform: rotate(120deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(7) { transform: rotate(144deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(8) { transform: rotate(168deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(9) { transform: rotate(192deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(10) { transform: rotate(216deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(11) { transform: rotate(240deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(12) { transform: rotate(264deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(13) { transform: rotate(288deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(14) { transform: rotate(312deg); }
+        .petal-layer-1 .sunflower-petal:nth-child(15) { transform: rotate(336deg); }
+
+        .petal-layer-2 .sunflower-petal:nth-child(1) { transform: rotate(12deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(2) { transform: rotate(36deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(3) { transform: rotate(60deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(4) { transform: rotate(84deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(5) { transform: rotate(108deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(6) { transform: rotate(132deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(7) { transform: rotate(156deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(8) { transform: rotate(180deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(9) { transform: rotate(204deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(10) { transform: rotate(228deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(11) { transform: rotate(252deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(12) { transform: rotate(276deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(13) { transform: rotate(300deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(14) { transform: rotate(324deg); }
+        .petal-layer-2 .sunflower-petal:nth-child(15) { transform: rotate(348deg); }
+
+        @keyframes centerRotate {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        /* ROSAS CORREGIDAS - CENTRO PERFECTAMENTE CENTRADO */
+        .rose {
+            position: absolute;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.2));
+            z-index: 5;
+        }
+
+        .rose:hover {
+            transform: scale(1.3) rotate(15deg);
+            filter: drop-shadow(0 15px 30px rgba(0,0,0,0.3));
+        }
+
+        .rose-container {
+            position: relative;
+            width: 100px;
+            height: 100px;
+        }
+
+        .rose-center {
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle at 30% 30%, 
+                #FFB6C1 0%, 
+                #FF69B4 30%, 
+                #FF1493 70%, 
+                #C71585 100%);
+            border-radius: 50%;
+            position: absolute;
+            top: 65%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 15;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .rose-petal-layer {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .rose-petal {
+            position: absolute;
+            border-radius: 50% 50% 0 50%;
+            /* CORREGIDO: transform-origin desde el centro del pétalo hacia el centro de la rosa */
+            transform-origin: 50% 100%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .rose-petal::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, 
+                rgba(255,255,255,0.3) 0%, 
+                transparent 50%);
+            border-radius: inherit;
+        }
+
+        .rose-petal-layer-1 .rose-petal {
+            width: 30px;
+            height: 30px;
+            background: linear-gradient(135deg, 
+                #FFB6C1 0%, 
+                #FF69B4 50%, 
+                #FF1493 100%);
+            /* CORREGIDO: Posicionamiento desde el centro */
+            top: -15px;
+            left: -15px;
+        }
+
+        .rose-petal-layer-2 .rose-petal {
+            width: 35px;
+            height: 35px;
+            background: linear-gradient(135deg, 
+                #FF69B4 0%, 
+                #FF1493 50%, 
+                #C71585 100%);
+            opacity: 0.9;
+            /* CORREGIDO: Posicionamiento desde el centro */
+            top: -17.5px;
+            left: -17.5px;
+        }
+
+        .rose-petal-layer-3 .rose-petal {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, 
+                #FF1493 0%, 
+                #C71585 50%, 
+                #8B008B 100%);
+            opacity: 0.8;
+            /* CORREGIDO: Posicionamiento desde el centro */
+            top: -20px;
+            left: -20px;
+        }
+
+        /* Pétalos de rosa individuales con rotación */
+        .rose-petal-layer-1 .rose-petal:nth-child(1) { transform: rotate(0deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(2) { transform: rotate(45deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(3) { transform: rotate(90deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(4) { transform: rotate(135deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(5) { transform: rotate(180deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(6) { transform: rotate(225deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(7) { transform: rotate(270deg); }
+        .rose-petal-layer-1 .rose-petal:nth-child(8) { transform: rotate(315deg); }
+
+        .rose-petal-layer-2 .rose-petal:nth-child(1) { transform: rotate(22.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(2) { transform: rotate(67.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(3) { transform: rotate(112.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(4) { transform: rotate(157.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(5) { transform: rotate(202.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(6) { transform: rotate(247.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(7) { transform: rotate(292.5deg); }
+        .rose-petal-layer-2 .rose-petal:nth-child(8) { transform: rotate(337.5deg); }
+
+        .rose-petal-layer-3 .rose-petal:nth-child(1) { transform: rotate(0deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(2) { transform: rotate(45deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(3) { transform: rotate(90deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(4) { transform: rotate(135deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(5) { transform: rotate(180deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(6) { transform: rotate(225deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(7) { transform: rotate(270deg); }
+        .rose-petal-layer-3 .rose-petal:nth-child(8) { transform: rotate(315deg); }
+
+        /* CORAZONES MEJORADOS */
+        .heart {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            animation: heartbeat 2.5s ease-in-out infinite;
+            filter: drop-shadow(0 5px 10px rgba(233, 30, 99, 0.3));
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            z-index: 5;
+        }
+
+        .heart:before,
+        .heart:after {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            width: 15px;
+            height: 24px;
+            background: linear-gradient(135deg, #ff1744 0%, #e91e63 50%, #ad1457 100%);
+            border-radius: 15px 15px 0 0;
+            transform: rotate(-45deg);
+            transform-origin: 0 100%;
+            box-shadow: inset 0 2px 4px rgba(255,255,255,0.3);
+        }
+
+        .heart:after {
+            left: 0;
+            transform: rotate(45deg);
+            transform-origin: 100% 100%;
+        }
+
+        .heart:hover {
+            transform: scale(1.4);
+            animation: heartPulse 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            filter: drop-shadow(0 8px 16px rgba(233, 30, 99, 0.5));
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            75% { transform: scale(1.05); }
+        }
+
+        @keyframes heartPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.6); }
+            100% { transform: scale(1.4); }
+        }
+
+        /* CORAZONES FLOTANTES MEJORADOS */
+        .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .floating-heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            opacity: 0.9;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .floating-heart:before,
+        .floating-heart:after {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            width: 10px;
+            height: 16px;
+            background: linear-gradient(135deg, #ff69b4 0%, #ff1744 100%);
+            border-radius: 10px 10px 0 0;
+            transform: rotate(-45deg);
+            transform-origin: 0 100%;
+        }
+
+        .floating-heart:after {
+            left: 0;
+            transform: rotate(45deg);
+            transform-origin: 100% 100%;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0);
+                opacity: 0;
+            }
+            5% {
+                opacity: 0.9;
+                transform: translateY(95vh) rotate(18deg) scale(0.3);
+            }
+            10% {
+                transform: translateY(90vh) rotate(36deg) scale(0.6);
+            }
+            15% {
+                transform: translateY(85vh) rotate(54deg) scale(0.9);
+            }
+            20% {
+                transform: translateY(80vh) rotate(72deg) scale(1);
+            }
+            80% {
+                opacity: 0.9;
+                transform: translateY(20vh) rotate(288deg) scale(1);
+            }
+            90% {
+                opacity: 0.5;
+                transform: translateY(10vh) rotate(324deg) scale(0.8);
+            }
+            100% {
+                transform: translateY(-10vh) rotate(360deg) scale(0);
+                opacity: 0;
+            }
+        }
+
+        /* BOTONES SÚPER ESTILIZADOS */
+        .button-container {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .interactive-button {
+            background: linear-gradient(135deg, 
+                #667eea 0%, 
+                #764ba2 100%);
+            border: none;
+            color: white;
+            padding: 18px 35px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            box-shadow: 
+                0 10px 20px rgba(102, 126, 234, 0.4),
+                0 6px 6px rgba(102, 126, 234, 0.1),
+                0 0 0 1px rgba(255,255,255,0.1) inset;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .interactive-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255,255,255,0.3), 
+                transparent);
+            transition: left 0.5s;
+        }
+
+        .interactive-button:hover::before {
+            left: 100%;
+        }
+
+        .interactive-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 
+                0 15px 35px rgba(102, 126, 234, 0.6),
+                0 10px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .interactive-button:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .magic-button {
+            background: linear-gradient(135deg, 
+                #ff6b35 0%, 
+                #f7931e 100%);
+            box-shadow: 
+                0 10px 20px rgba(255, 107, 53, 0.4),
+                0 6px 6px rgba(255, 107, 53, 0.1),
+                0 0 0 1px rgba(255,255,255,0.1) inset;
+        }
+
+        .magic-button:hover {
+            box-shadow: 
+                0 15px 35px rgba(255, 107, 53, 0.6),
+                0 10px 15px rgba(255, 107, 53, 0.2);
+        }
+
+        /* CELEBRACIÓN MEJORADA */
+        .celebration {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff69b4;
+            opacity: 0;
+            z-index: 100;
+            pointer-events: none;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            font-family: 'Dancing Script', cursive;
+            transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        /* PARTÍCULAS MÁGICAS */
+        .sparkle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #FFD700;
+            border-radius: 50%;
+            animation: sparkle 3s ease-in-out infinite;
+            box-shadow: 0 0 10px #FFD700;
+        }
+
+        @keyframes sparkle {
+            0%, 100% {
+                opacity: 0;
+                transform: scale(0) rotate(0deg);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1) rotate(180deg);
+            }
+        }
+
+        /* INSTRUCCIONES DIDÁCTICAS */
+        .instructions {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            padding: 1rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            font-size: 0.9rem;
+            color: #2d5016;
+            text-align: center;
+            animation: instructionsPulse 4s ease-in-out infinite;
+            z-index: 50;
+        }
+
+        @keyframes instructionsPulse {
+            0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); }
+            50% { opacity: 1; transform: translateX(-50%) scale(1.02); }
+        }
+
+        /* RESPONSIVE MEJORADO */
+        @media (max-width: 768px) {
+            .title {
+                font-size: 3rem;
+            }
+            .message-card {
+                margin: 1rem;
+                padding: 2rem;
+            }
+            .button-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .interactive-button {
+                width: 100%;
+                max-width: 300px;
+            }
+            .instructions {
+                font-size: 0.8rem;
+                padding: 0.8rem 1.5rem;
+            }
+        }
+
+        /* EFECTOS ADICIONALES */
+        .glow-effect {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(255,107,53,0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: glowMove 6s ease-in-out infinite;
+        }
+
+        @keyframes glowMove {
+            0%, 100% { transform: translate(-50px, -50px); }
+            50% { transform: translate(50px, 50px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="glow-effect" style="top: 10%; left: 10%;"></div>
+    <div class="glow-effect" style="top: 60%; right: 10%; animation-delay: -3s;"></div>
+    
+    <div class="floating-hearts" id="floating-hearts"></div>
+    
+    <div class="container">
+        <h1 class="title">🌻 ¡Feliz 21 de Septiembre! 💖</h1>
+        
+        <div class="message-card">
+            <h2>💖 Un Día Muy Especial 💖</h2>
+            <div class="date-highlight">21 de Septiembre 2025</div>
+            <p>En este hermoso día lleno de girasoles radiantes, rosas hermosas y corazones palpitantes, quiero que sepas que brillas como el sol más hermoso y eres tan especial como cada momento mágico que vivimos juntos.</p>
+            <p>Que este día esté repleto de alegría infinita, sonrisas contagiosas y momentos que quedarán grabados en el corazón para siempre. ¡Eres absolutamente increíble y mereces toda la felicidad del mundo! ✨</p>
+            
+            <div class="button-container">
+                <button class="interactive-button magic-button" onclick="createMagic()">✨ Crear Magia Especial ✨</button>
+                <button class="interactive-button" onclick="createRainbow()">🌸 Jardín de Flores 🌸</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="celebration" id="celebration"></div>
+    
+    <div class="instructions">
+        💡 Haz clic en cualquier lugar para crear flores | Espacio: Magia | R: Jardín | H: Celebración
+    </div>
+
+    <script>
+        // Crear girasol súper realista
+        function createSunflower(x, y) {
+            const sunflower = document.createElement('div');
+            sunflower.className = 'sunflower';
+            sunflower.style.left = (x - 60) + 'px';
+            sunflower.style.top = (y - 60) + 'px';
+            
+            const container = document.createElement('div');
+            container.className = 'sunflower-container';
+            
+            // Crear capas de pétalos
+            const petalLayer1 = document.createElement('div');
+            petalLayer1.className = 'petal-layer petal-layer-1';
+            
+            const petalLayer2 = document.createElement('div');
+            petalLayer2.className = 'petal-layer petal-layer-2';
+            
+            // Añadir pétalos a la primera capa
+            for (let i = 0; i < 15; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'sunflower-petal';
+                petalLayer1.appendChild(petal);
+            }
+            
+            // Añadir pétalos a la segunda capa
+            for (let i = 0; i < 15; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'sunflower-petal';
+                petalLayer2.appendChild(petal);
+            }
+            
+            // Crear centro
+            const center = document.createElement('div');
+            center.className = 'sunflower-center';
+            
+            container.appendChild(petalLayer1);
+            container.appendChild(petalLayer2);
+            container.appendChild(center);
+            sunflower.appendChild(container);
+            
+            // Añadir sparkles
+            for (let i = 0; i < 12; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.style.left = Math.random() * 120 + 'px';
+                sparkle.style.top = Math.random() * 120 + 'px';
+                sparkle.style.animationDelay = Math.random() * 3 + 's';
+                sunflower.appendChild(sparkle);
+            }
+            
+            sunflower.addEventListener('click', function() {
+                this.style.transform = 'scale(1.8) rotate(1080deg)';
+                this.style.transition = 'all 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                    this.style.transition = 'all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                }, 1500);
+                showCelebration('🌻 ¡Qué hermoso girasol! 🌻');
+                createSparkleExplosion(x, y);
+            });
+            
+            document.body.appendChild(sunflower);
+            
+            setTimeout(() => {
+                if (sunflower.parentNode) {
+                    sunflower.style.opacity = '0';
+                    sunflower.style.transform = 'scale(0)';
+                    setTimeout(() => sunflower.remove(), 500);
+                }
+            }, 12000);
+        }
+
+        // Crear rosa realista
+        function createRose(x, y) {
+            const rose = document.createElement('div');
+            rose.className = 'rose';
+            rose.style.left = (x - 0) + 'px';
+            rose.style.top = (y - 0) + 'px';
+            
+            const container = document.createElement('div');
+            container.className = 'rose-container';
+            
+            // Crear capas de pétalos
+            const petalLayer1 = document.createElement('div');
+            petalLayer1.className = 'rose-petal-layer rose-petal-layer-1';
+            
+            const petalLayer2 = document.createElement('div');
+            petalLayer2.className = 'rose-petal-layer rose-petal-layer-2';
+            
+            const petalLayer3 = document.createElement('div');
+            petalLayer3.className = 'rose-petal-layer rose-petal-layer-3';
+            
+            // Añadir pétalos a las capas
+            for (let i = 0; i < 8; i++) {
+                const petal1 = document.createElement('div');
+                petal1.className = 'rose-petal';
+                petalLayer1.appendChild(petal1);
+                
+                const petal2 = document.createElement('div');
+                petal2.className = 'rose-petal';
+                petalLayer2.appendChild(petal2);
+                
+                const petal3 = document.createElement('div');
+                petal3.className = 'rose-petal';
+                petalLayer3.appendChild(petal3);
+            }
+            
+            // Crear centro
+            const center = document.createElement('div');
+            center.className = 'rose-center';
+            
+            container.appendChild(petalLayer3);
+            container.appendChild(petalLayer2);
+            container.appendChild(petalLayer1);
+            container.appendChild(center);
+            rose.appendChild(container);
+            
+            // Añadir sparkles
+            for (let i = 0; i < 8; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.style.left = Math.random() * 100 + 'px';
+                sparkle.style.top = Math.random() * 100 + 'px';
+                sparkle.style.animationDelay = Math.random() * 3 + 's';
+                sparkle.style.background = `hsl(${Math.random() * 60 + 300}, 100%, 60%)`;
+                rose.appendChild(sparkle);
+            }
+            
+            rose.addEventListener('click', function() {
+                this.style.transform = 'scale(1.8) rotate(1080deg)';
+                this.style.transition = 'all 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                    this.style.transition = 'all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                }, 1500);
+                showCelebration('🌹 ¡Qué hermosa rosa! 🌹');
+                createSparkleExplosion(x, y);
+            });
+            
+            document.body.appendChild(rose);
+            
+            setTimeout(() => {
+                if (rose.parentNode) {
+                    rose.style.opacity = '0';
+                    rose.style.transform = 'scale(0)';
+                    setTimeout(() => rose.remove(), 500);
+                }
+            }, 12000);
+        }
+
+        // Crear corazón mejorado
+        function createHeart(x, y) {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.style.left = (x - 15) + 'px';
+            heart.style.top = (y - 15) + 'px';
+            heart.style.zIndex = '5';
+            
+            const colors = [
+                ['#ff1744', '#e91e63', '#ad1457'],
+                ['#e91e63', '#f06292', '#c2185b'],
+                ['#ff69b4', '#ff1744', '#d500f9'],
+                ['#f06292', '#ff4081', '#e91e63']
+            ];
+            const colorSet = colors[Math.floor(Math.random() * colors.length)];
+            
+            heart.style.filter = `hue-rotate(${Math.random() * 30}deg)`;
+            
+            heart.addEventListener('click', function() {
+                this.style.animation = 'heartPulse 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                showCelebration('💖 ¡Amor infinito! 💖');
+                createHeartExplosion(x, y);
+                setTimeout(() => {
+                    this.style.animation = 'heartbeat 2.5s ease-in-out infinite';
+                }, 600);
+            });
+            
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                if (heart.parentNode) {
+                    heart.style.opacity = '0';
+                    heart.style.transform = 'scale(0)';
+                    setTimeout(() => heart.remove(), 500);
+                }
+            }, 10000);
+        }
+
+        // Crear explosión de sparkles
+        function createSparkleExplosion(x, y) {
+            for (let i = 0; i < 20; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.style.position = 'absolute';
+                sparkle.style.width = '8px';
+                sparkle.style.height = '8px';
+                sparkle.style.background = `hsl(${Math.random() * 60 + 30}, 100%, 60%)`;
+                sparkle.style.borderRadius = '50%';
+                sparkle.style.left = x + 'px';
+                sparkle.style.top = y + 'px';
+                sparkle.style.pointerEvents = 'none';
+                sparkle.style.zIndex = '100';
+                sparkle.style.boxShadow = `0 0 10px ${sparkle.style.background}`;
+                
+                const angle = (Math.PI * 2 * i) / 20;
+                const velocity = 100 + Math.random() * 100;
+                const vx = Math.cos(angle) * velocity;
+                const vy = Math.sin(angle) * velocity;
+                
+                document.body.appendChild(sparkle);
+                
+                let startTime = Date.now();
+                function animate() {
+                    const elapsed = Date.now() - startTime;
+                    const progress = elapsed / 2000;
+                    
+                    if (progress >= 1) {
+                        sparkle.remove();
+                        return;
+                    }
+                    
+                    const currentX = x + vx * progress;
+                    const currentY = y + vy * progress + (progress * progress * 200);
+                    
+                    sparkle.style.left = currentX + 'px';
+                    sparkle.style.top = currentY + 'px';
+                    sparkle.style.opacity = 1 - progress;
+                    sparkle.style.transform = `scale(${1 - progress * 0.5}) rotate(${progress * 360}deg)`;
+                    
+                    requestAnimationFrame(animate);
+                }
+                animate();
+            }
+        }
+
+        // Crear explosión de corazones
+        function createHeartExplosion(x, y) {
+            for (let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const miniHeart = document.createElement('div');
+                    miniHeart.style.position = 'absolute';
+                    miniHeart.style.width = '12px';
+                    miniHeart.style.height = '12px';
+                    miniHeart.style.left = x + 'px';
+                    miniHeart.style.top = y + 'px';
+                    miniHeart.style.pointerEvents = 'none';
+                    miniHeart.style.zIndex = '99';
+                    
+                    const colors = ['#ff1744', '#e91e63', '#ff69b4', '#f06292'];
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    
+                    miniHeart.innerHTML = `<style>
+                        .mini-heart-${i}:before, .mini-heart-${i}:after {
+                            content: '';
+                            position: absolute;
+                            left: 6px;
+                            top: 0;
+                            width: 6px;
+                            height: 9.6px;
+                            background: ${color};
+                            border-radius: 6px 6px 0 0;
+                            transform: rotate(-45deg);
+                            transform-origin: 0 100%;
+                        }
+                        .mini-heart-${i}:after {
+                            left: 0;
+                            transform: rotate(45deg);
+                            transform-origin: 100% 100%;
+                        }
+                    </style>`;
+                    
+                    miniHeart.className = `mini-heart-${i}`;
+                    
+                    const angle = Math.random() * Math.PI * 2;
+                    const velocity = 50 + Math.random() * 80;
+                    const vx = Math.cos(angle) * velocity;
+                    const vy = Math.sin(angle) * velocity - 50;
+                    
+                    document.body.appendChild(miniHeart);
+                    
+                    let startTime = Date.now();
+                    function animate() {
+                        const elapsed = Date.now() - startTime;
+                        const progress = elapsed / 3000;
+                        
+                        if (progress >= 1) {
+                            miniHeart.remove();
+                            return;
+                        }
+                        
+                        const currentX = x + vx * progress;
+                        const currentY = y + vy * progress + (progress * progress * 150);
+                        
+                        miniHeart.style.left = currentX + 'px';
+                        miniHeart.style.top = currentY + 'px';
+                        miniHeart.style.opacity = 1 - progress;
+                        miniHeart.style.transform = `scale(${1 - progress * 0.3}) rotate(${progress * 180}deg)`;
+                        
+                        requestAnimationFrame(animate);
+                    }
+                    animate();
+                }, i * 50);
+            }
+        }
+
+        // Crear corazones flotantes mejorados
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 4 + 6) + 's';
+            heart.style.animationDelay = Math.random() * 3 + 's';
+            
+            const hue = Math.random() * 60 + 300; // Tonos rosa/magenta
+            heart.style.filter = `hue-rotate(${hue}deg) saturate(120%)`;
+            
+            document.getElementById('floating-hearts').appendChild(heart);
+            
+            setTimeout(() => {
+                if (heart.parentNode) {
+                    heart.remove();
+                }
+            }, 10000);
+        }
+
+        // Mostrar celebración mejorada
+        function showCelebration(message) {
+            const celebration = document.getElementById('celebration');
+            celebration.textContent = message;
+            celebration.style.opacity = '1';
+            celebration.style.transform = 'translate(-50%, -50%) scale(1.3) rotate(5deg)';
+            
+            setTimeout(() => {
+                celebration.style.transform = 'translate(-50%, -50%) scale(1.1) rotate(-3deg)';
+            }, 200);
+            
+            setTimeout(() => {
+                celebration.style.opacity = '0';
+                celebration.style.transform = 'translate(-50%, -50%) scale(1) rotate(0deg)';
+            }, 2500);
+        }
+
+        // Función mágica principal mejorada
+        function createMagic() {
+            showCelebration('✨ ¡Creando magia especial para ti! ✨');
+            
+            // Crear múltiples flores con timing perfecto
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * (window.innerWidth - 120) + 60;
+                    const y = Math.random() * (window.innerHeight - 120) + 60;
+                    
+                    if (i % 2 === 0) {
+                        createSunflower(x, y);
+                    } else {
+                        createRose(x, y);
+                    }
+                }, i * 400);
+            }
+            
+            // Crear múltiples corazones con efecto cascada
+            for (let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * (window.innerWidth - 30) + 15;
+                    const y = Math.random() * (window.innerHeight - 30) + 15;
+                    createHeart(x, y);
+                }, i * 250);
+            }
+            
+            // Explosión de sparkles centrales
+            setTimeout(() => {
+                createSparkleExplosion(window.innerWidth / 2, window.innerHeight / 2);
+            }, 1000);
+        }
+
+        // Nueva función: Jardín de flores
+        function createRainbow() {
+            showCelebration('🌸 ¡Jardín de flores hermosas! 🌸');
+            
+            // Crear flores en forma de arco iris
+            const centerX = window.innerWidth / 2;
+            const centerY = window.innerHeight / 2;
+            const radius = Math.min(window.innerWidth, window.innerHeight) / 3;
+            
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const angle = (i / 20) * Math.PI;
+                    const x = centerX + Math.cos(angle) * radius;
+                    const y = centerY + Math.sin(angle) * radius * 0.5;
+                    
+                    if (i % 2 === 0) {
+                        createSunflower(x, y);
+                    } else {
+                        createRose(x, y);
+                    }
+                }, i * 100);
+            }
+            
+            // Flores en los extremos
+            setTimeout(() => {
+                createSunflower(centerX - radius, centerY);
+                createRose(centerX + radius, centerY);
+            }, 500);
+            
+            // Lluvia de corazones desde arriba
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'floating-heart';
+                    heart.style.left = Math.random() * 100 + '%';
+                    heart.style.top = '-50px';
+                    heart.style.animationDuration = '4s';
+                    heart.style.animationName = 'float';
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => heart.remove(), 4000);
+                }, i * 200);
+            }
+        }
+
+        // Eventos mejorados de clic en la pantalla
+        document.addEventListener('click', function(e) {
+            const target = e.target;
+            const isBackground = target.tagName === 'BODY' || 
+                                target.className === 'container' || 
+                                target.classList.contains('glow-effect');
+            
+            if (isBackground) {
+                const random = Math.random();
+                if (random > 0.6) {
+                    createSunflower(e.clientX, e.clientY);
+                } else if (random > 0.3) {
+                    createRose(e.clientX, e.clientY);
+                } else if (random > 0.1) {
+                    createHeart(e.clientX, e.clientY);
+                } else {
+                    // Crear ambos
+                    createRose(e.clientX - 30, e.clientY);
+                    createSunflower(e.clientX + 30, e.clientY);
+                }
+            }
+        });
+
+        // Sistema de partículas ambiente
+        function createAmbientParticles() {
+            setInterval(() => {
+                const particle = document.createElement('div');
+                particle.style.position = 'absolute';
+                particle.style.width = '3px';
+                particle.style.height = '3px';
+                particle.style.background = `hsl(${Math.random() * 60 + 30}, 70%, 70%)`;
+                particle.style.borderRadius = '50%';
+                particle.style.left = Math.random() * window.innerWidth + 'px';
+                particle.style.top = window.innerHeight + 'px';
+                particle.style.pointerEvents = 'none';
+                particle.style.opacity = '0.6';
+                particle.style.animation = `float ${Math.random() * 3 + 5}s linear infinite`;
+                particle.style.boxShadow = '0 0 6px currentColor';
+                
+                document.body.appendChild(particle);
+                
+                setTimeout(() => particle.remove(), 8000);
+            }, 2000);
+        }
+
+        // Inicialización mejorada
+        window.addEventListener('load', function() {
+            // Mensaje de bienvenida
+            setTimeout(() => {
+                showCelebration('¡Bienvenida a tu día mágico! 🌻🌹💖');
+            }, 500);
+            
+            // Crear elementos iniciales con animación de entrada
+            for (let i = 0; i < 6; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * (window.innerWidth - 120) + 60;
+                    const y = Math.random() * (window.innerHeight - 120) + 60;
+                    
+                    if (i % 2 === 0) {
+                        createSunflower(x, y);
+                    } else {
+                        createRose(x, y);
+                    }
+                }, i * 800);
+            }
+            
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * (window.innerWidth - 30) + 15;
+                    const y = Math.random() * (window.innerHeight - 30) + 15;
+                    createHeart(x, y);
+                }, i * 600);
+            }
+            
+            // Corazones flotantes continuos
+            setInterval(createFloatingHeart, 2000);
+            
+            // Partículas ambiente
+            createAmbientParticles();
+            
+            // Cambios automáticos cada cierto tiempo
+            setInterval(() => {
+                if (Math.random() > 0.8) {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight;
+                    
+                    if (Math.random() > 0.5) {
+                        createSunflower(x, y);
+                    } else {
+                        createRose(x, y);
+                    }
+                }
+            }, 5000);
+        });
+
+        // Efectos de teclado mejorados
+        document.addEventListener('keydown', function(e) {
+            switch(e.key) {
+                case ' ':
+                    e.preventDefault();
+                    createMagic();
+                    break;
+                case 'r':
+                case 'R':
+                    createRainbow();
+                    break;
+                case 'h':
+                case 'H':
+                    showCelebration('💝 ¡Feliz día especial! 💝');
+                    break;
+            }
+        });
+
+        // Efecto de mouse trail
+        let mouseTrail = [];
+        document.addEventListener('mousemove', function(e) {
+            mouseTrail.push({x: e.clientX, y: e.clientY, time: Date.now()});
+            
+            if (mouseTrail.length > 20) {
+                mouseTrail.shift();
+            }
+            
+            if (Math.random() > 0.95) {
+                const trail = document.createElement('div');
+                trail.style.position = 'absolute';
+                trail.style.width = '4px';
+                trail.style.height = '4px';
+                trail.style.background = '#ff69b4';
+                trail.style.borderRadius = '50%';
+                trail.style.left = e.clientX + 'px';
+                trail.style.top = e.clientY + 'px';
+                trail.style.pointerEvents = 'none';
+                trail.style.opacity = '0.7';
+                trail.style.animation = 'sparkle 1s ease-out forwards';
+                
+                document.body.appendChild(trail);
+                setTimeout(() => trail.remove(), 1000);
+            }
+        });
+    </script>
+</body>
+</html>
